@@ -1,0 +1,146 @@
+# ============================================================
+# Relics of Fate – Relic Definitions (10 relics)
+# No weaknesses, no leveling. Every relic grants TWO passives,
+# plus one active and one ultimate ability.
+# ============================================================
+relics:
+
+  storm:
+    name: "Storm"
+    color: "YELLOW"
+    icon: "LIGHTNING_ROD"
+    lore:
+      - "&7Born of thunder and lightning,"
+      - "&7you command the skies themselves."
+    passives:
+      - "LIGHTNING_IMMUNITY"
+      - "SPEED_BOOST"
+    active: "LIGHTNING_STRIKE"
+    ultimate: "LIGHTNING_STORM"
+    particle-theme: "ELECTRIC"
+
+  void:
+    name: "Void"
+    color: "DARK_PURPLE"
+    icon: "CRYING_OBSIDIAN"
+    lore:
+      - "&7The abyss gazes back at you."
+      - "&7You are one with nothingness."
+    passives:
+      - "NIGHT_VISION"
+      - "SLOW_FALLING"
+    active: "BLINK"
+    ultimate: "BLACK_HOLE"
+    particle-theme: "VOID"
+
+  inferno:
+    name: "Inferno"
+    color: "RED"
+    icon: "MAGMA_BLOCK"
+    lore:
+      - "&7Everything burns in your wake."
+      - "&7You are the living embodiment of flame."
+    passives:
+      - "FIRE_RESISTANCE"
+      - "RESISTANCE_BOOST"
+    active: "METEOR"
+    ultimate: "INFERNO_WAVE"
+    particle-theme: "FIRE"
+
+  frost:
+    name: "Frost"
+    color: "AQUA"
+    icon: "BLUE_ICE"
+    lore:
+      - "&7Winter obeys your every whisper."
+      - "&7Cold is comfort; warmth is weakness."
+    passives:
+      - "FREEZE_IMMUNITY"
+      - "SATURATION"
+    active: "ICE_SPIKE"
+    ultimate: "ABSOLUTE_ZERO"
+    particle-theme: "FROST"
+
+  shadow:
+    name: "Shadow"
+    color: "DARK_GRAY"
+    icon: "COAL"
+    lore:
+      - "&7You move between light and darkness."
+      - "&7Unseen. Silent. Deadly."
+    passives:
+      - "NIGHT_VISION"
+      - "JUMP_BOOST"
+    active: "SHADOW_STEP"
+    ultimate: "SHADOW_REALM"
+    particle-theme: "SHADOW"
+
+  nature:
+    name: "Nature"
+    color: "GREEN"
+    icon: "OAK_SAPLING"
+    lore:
+      - "&7The forest grows at your command."
+      - "&7You are the voice of the wild."
+    passives:
+      - "FASTER_CROPS"
+      - "SATURATION"
+    active: "ENTANGLE"
+    ultimate: "FOREST_GUARDIAN"
+    particle-theme: "NATURE"
+
+  blood:
+    name: "Blood"
+    color: "RED"
+    icon: "REDSTONE"
+    lore:
+      - "&7Every wound you deal feeds you."
+      - "&7Life flows where you walk."
+    passives:
+      - "LIFESTEAL"
+      - "FREEZE_IMMUNITY"
+    active: "BLOOD_SURGE"
+    ultimate: "BLOOD_FRENZY"
+    particle-theme: "BLOOD"
+
+  earth:
+    name: "Earth"
+    color: "DARK_GREEN"
+    icon: "GRASS_BLOCK"
+    lore:
+      - "&7Mountains bow to your command."
+      - "&7Ancient and immovable as the land itself."
+    passives:
+      - "REDUCED_KNOCKBACK"
+      - "RESISTANCE_BOOST"
+    active: "EARTHQUAKE"
+    ultimate: "TECTONIC_SHIFT"
+    particle-theme: "EARTH"
+
+  phoenix:
+    name: "Phoenix"
+    color: "GOLD"
+    icon: "BLAZE_POWDER"
+    lore:
+      - "&7Death is merely a pause for you."
+      - "&7You rise, again and again, from the ashes."
+    passives:
+      - "FIRE_RESISTANCE"
+      - "SATURATION"
+    active: "REBIRTH_FLAME"
+    ultimate: "RESURRECTION"
+    particle-theme: "FIRE"
+
+  wind:
+    name: "Wind"
+    color: "WHITE"
+    icon: "FEATHER"
+    lore:
+      - "&7You ride the currents of the sky."
+      - "&7Swift. Free. Untameable."
+    passives:
+      - "SLOW_FALLING"
+      - "SPEED_BOOST"
+    active: "TORNADO"
+    ultimate: "HURRICANE"
+    particle-theme: "WIND"

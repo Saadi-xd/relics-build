@@ -1,0 +1,37 @@
+# ============================================================
+# Relics of Fate – Configuration
+# ============================================================
+
+database:
+  file: "relics.db"
+
+first-join:
+  enabled: true
+  fade-ticks: 40
+  title-stay-ticks: 60
+  reveal-delay-ticks: 100
+  firework-count: 5
+  announce-to-server: true
+  announce-format: "&6⚡ &e{player} &6has awakened the &c{relic} &6Relic!"
+
+cooldowns:
+  active-seconds: 20
+  ultimate-seconds: 90
+
+relic-item:
+  material: "NETHER_STAR"
+  name-format: "&6&l✦ {relic} Relic"
+  unbreakable: true
+  glow: true
+
+messages:
+  prefix: "&8[&6Relics&8] &r"
+  no-permission: "&cYou don't have permission to do that."
+  player-only: "&cOnly players can use this command."
+  unknown-relic: "&cUnknown relic: &e{relic}"
+  ability-cooldown: "&cAbility on cooldown! &e{time}s &cremaining."
+  not-holding-relic: "&cHold your Relic item to use this ability."
+  relic-item-lost: "&cYou lost your relic item! Use /relic to get a new one."
+  relic-soulbound: "&cYour Relic is bound to you and cannot be dropped, stored, or given away."
+
+debug: false

@@ -1,0 +1,36 @@
+name: RelicsOfFate
+version: '${project.version}'
+main: dev.relics.RelicsOfFate
+api-version: '1.21'
+description: "Permanently assign unique Relics to players, activated via a relic item."
+authors: [RelicsTeam]
+
+softdepend:
+  - PlaceholderAPI
+
+commands:
+  relic:
+    description: "Main Relics of Fate command"
+    usage: "/<command> [subcommand]"
+    permission: relics.use
+    aliases: [r, rlc]
+
+permissions:
+  relics.use:
+    description: "Use basic relic commands"
+    default: true
+  relics.ability:
+    description: "Activate relic ability with the relic item"
+    default: true
+  relics.admin:
+    description: "Access all admin commands"
+    default: op
+  relics.admin.give:
+    description: "Give a relic to a player"
+    default: op
+  relics.admin.reroll:
+    description: "Reroll a player's relic"
+    default: op
+  relics.admin.reload:
+    description: "Reload config"
+    default: op
